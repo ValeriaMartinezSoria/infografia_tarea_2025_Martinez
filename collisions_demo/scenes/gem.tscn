@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bxs67805y1pms"]
+
+[ext_resource type="Script" uid="uid://b62f5wsn1a3xq" path="res://scripts/gem.gd" id="1_mpwtx"]
+[ext_resource type="Texture2D" uid="uid://wnv81dt40220" path="res://assets/textures/gem.png" id="2_bhq7q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rj4j3"]
+radius = 20.2485
+
+[node name="Gem" type="Area2D"]
+collision_layer = 128
+collision_mask = 2
+script = ExtResource("1_mpwtx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_rj4j3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_bhq7q")
